@@ -1,0 +1,67 @@
+#########PRODUCTOS##########
+GET http://localhost:3000/api/licitaciones/lugar_ejecucion
+
+###
+GET http://localhost:3000/api/licitaciones/search_results/madrid/45000000
+
+###
+GET http://localhost:3000/api/licitaciones/licitacion/110
+###
+GET http://localhost:3000/api/licitaciones/conteo_sectores
+###
+GET http://localhost:3000/api/licitaciones/dashboard-sectores-ciudades
+###
+GET http://localhost:3000/api/licitaciones/relacionadas/110
+
+
+###
+POST http://localhost:3000/api/usuarios/register
+Content-Type: application/json
+
+{
+    "nombre": "Mam",
+    "apellidos": "Camara",
+    
+}
+
+###
+POST http://localhost:3000/api/usuarios/getusuariobyid
+Content-Type: application/json
+
+{
+    "idUsuario": 1
+}
+
+
+###
+POST http://localhost:3000/api/usuarios/getusuariobyemail
+Content-Type: application/json
+
+{
+    "emailUsuario": ""
+}
+
+###
+POST http://localhost:3000/api/usuarios/login
+Content-Type: application/json
+
+{
+    "email": "",
+    "contrasena":"12345678"
+}
+
+###
+
+
+###
+
+###
+
+###
+"sectores":"",
+"ubicaciones":"",
+"presupuesto_minimo":"",
+"presupuesto_maximo":""
+"id_usuario": "",
+
+
